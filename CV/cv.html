@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Refi Abdillah</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Variables untuk tema Brown Aesthetic */
+        :root {
+            --primary-color: #5D4037; /* Cokelat tua untuk teks utama */
+            --accent-color: #8D6E63; /* Cokelat muda untuk aksen/garis */
+            --text-dark: #333333;
+            --text-light: #555555;
+            --bg-color: #f4f4f4;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 40px 0;
+        }
+
+        /* Container berukuran kertas A4 */
+        .cv-container {
+            width: 210mm; /* Lebar A4 */
+            min-height: 297mm; /* Tinggi A4 */
+            background-color: var(--white);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 20mm; /* Margin dalam kertas */
+            position: relative;
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        header h2 {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            font-size: 11px;
+            color: var(--text-light);
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .contact-info a {
+            color: var(--text-light);
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            color: var(--primary-color);
+        }
+
+        /* SECTION STYLES */
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        p, ul, li {
+            font-size: 11px;
+            color: var(--text-dark);
+            text-align: justify;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+
+        li {
+            margin-bottom: 3px;
+        }
+
+        /* ITEM STYLES (Pengalaman & Pendidikan) */
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+
+        .item-title {
+            font-weight: 600;
+            font-size: 12px;
+            color: var(--primary-color);
+        }
+
+        .item-date {
+            font-size: 10px;
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+
+        .item-subtitle {
+            font-style: italic;
+            font-size: 11px;
+            color: var(--text-light);
+            margin-bottom: 5px;
+        }
+
+        .badge-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 5px;
+        }
+        .badge-item {
+            background: #fdf5f2;
+            border: 1px solid var(--accent-color);
+            border-radius: 4px;
+            padding: 4px 8px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 9.5px;
+            font-weight: 500;
+            color: var(--primary-color);
+        }
+        .badge-item i { color: #d4a373; }
+
+        /* SKILLS SECTION */
+        .skills-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 5px;
+        }
+
+        .skills-category strong {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* PRINT SETTINGS */
+        @media print {
+            body {
+                background-color: var(--white);
+                padding: 0;
+                margin: 0;
+                display: block;
+            }
+            .cv-container {
+                box-shadow: none;
+                width: 100%;
+                min-height: auto;
+                padding: 10mm; /* Sesuaikan margin saat print jika perlu */
+            }
+            /* Hilangkan ikon fa saat print agar lebih ATS friendly, 
+               atau biarkan saja jika ingin sedikit visual */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        
+        <!-- HEADER -->
+        <header>
+            <h1>Refi Abdillah</h1>
+            <h2>Informatics Student | Web Development & IoT Enthusiast</h2>
+            <div class="contact-info">
+                <span><i class="fas fa-map-marker-alt"></i> Karawang, Indonesia</span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:refiabdillah19@gmail.com">refiabdillah19@gmail.com</a></span>
+                <span><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/refi-abdillah-627368293/" target="_blank">linkedin.com/in/refi-abdillah</a></span>
+                <span><i class="fab fa-github"></i> <a href="https://github.com/ItsRefii" target="_blank">github.com/ItsRefii</a></span>
+            </div>
+        </header>
+
+        <!-- RINGKASAN PROFESIONAL -->
+        <div class="section">
+            <h3 class="section-title">Ringkasan Profesional</h3>
+            <p>
+                Mahasiswa Informatika di Universitas Singaperbangsa Karawang yang antusias dan berorientasi pada pemecahan masalah melalui teknologi. Memiliki minat kuat dalam <strong>Software Development, IT Analysis,</strong> dan <strong>Internet of Things (IoT)</strong>. Aktif dalam organisasi kemahasiswaan dengan rekam jejak kepemimpinan, manajemen acara, dan relasi publik. Mencari peluang magang untuk mengaplikasikan kemampuan teknis, belajar praktik terbaik dari profesional industri, dan berkontribusi secara nyata dalam tim pengembangan IT.
+            </p>
+        </div>
+
+        <!-- PENDIDIKAN -->
+        <div class="section">
+            <h3 class="section-title">Pendidikan</h3>
+            <div>
+                <div class="item-header">
+                    <span class="item-title">Universitas Singaperbangsa Karawang</span>
+                    <span class="item-date">2024 – Sekarang</span>
+                </div>
+                <div class="item-subtitle">Fakultas Ilmu Komputer, Program Studi Informatika</div>
+                <p><strong>IPK: 3.97 / 4.00</strong></p> 
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">Sertifikasi & Penghargaan (Badges)</h3>
+            <div style="margin-bottom: 5px;">
+                <p><strong>Bahasa Inggris:</strong> Sertifikat Bahasa Inggris - [UPA Bahasa,TOEFL] (Skor: 457)</p>
+            </div>
+            <div class="badge-container">
+                <div class="badge-item"><i class="fas fa-certificate"></i> Singaperbangsa English Proficiency Test (SEP-T)</div>
+                <div class="badge-item"><i class="fas fa-award"></i> Set Up an App Dev Environment on Google Cloud Skill Badge</div>
+                <p style="font-size: 9px; color: gray;">*Badge digital tersedia di LinkedIn/GitHub</p>
+            </div>
+        </div>
+
+        <!-- KEAHLIAN -->
+        <div class="section">
+            <h3 class="section-title">Keahlian (Skills)</h3>
+            <div class="skills-content">
+                <div class="skills-category">
+                    <p><strong>Pemrograman & Front-End:</strong> HTML, CSS, JavaScript, React.js, Bootstrap.</p>
+                </div>
+                <div class="skills-category">
+                    <p><strong>Back-End & Database:</strong> Java, PHP (Dasar), Python (Dasar), C++, Laragon.</p>
+                </div>
+                <div class="skills-category">
+                    <p><strong>Infrastruktur & Hardware:</strong> Proxmox Virtual Environment, Arduino Uno, MIKHMON.</p>
+                </div>
+                <div class="skills-category">
+                    <p><strong>Soft Skills:</strong> Kepemimpinan, Manajemen Acara (Event Organizing), Public Relations, Pemecahan Masalah, Kerja Sama Tim.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PENGALAMAN ORGANISASI -->
+        <div class="section">
+            <h3 class="section-title">Pengalaman Organisasi</h3>
+            
+            <div style="margin-bottom: 12px;">
+                <div class="item-header">
+                    <span class="item-title">Badan Legislatif Mahasiswa (BLM) Fakultas Ilmu Komputer</span>
+                    <span class="item-date">Jan 2026 – Sekarang</span>
+                </div>
+                <div class="item-subtitle">Anggota Komisi A</div>
+                <ul>
+                    <li>Menjadi Penanggung Jawab (PIC) program kerja Serah Terima Jabatan (SERTIJAB) 2026 untuk peresmian penyerahan jabatan organisasi.</li>
+                    <li>Mengelola administrasi dan dokumentasi secara rapi sebagai Sekretaris Pelaksana pada kegiatan <em>Legislative School</em>.</li>
+                    <li>Membangun komunikasi publik antar organisasi sebagai Anggota HUMAS pada Rapat Koordinasi Organisasi Mahasiswa FASILKOM 2026 dan Sidang Amandemen.</li>
+                    <li>Memastikan kesiapan operasional dan kelancaran acara sebagai Koordinator Divisi Peralatan di <em>Legislative Learning</em>.</li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="item-header">
+                    <span class="item-title">Himpunan Mahasiswa Informatika (HIMTIKA)</span>
+                    <span class="item-date">Jan 2025 – Des 2025</span>
+                </div>
+                <div class="item-subtitle">Anggota Divisi Relasi, Departemen Public Relation</div>
+                <ul>
+                    <li>Memimpin dan mengeksekusi kunjungan industri ke instansi Badan Riset dan Inovasi Nasional (BRIN) sebagai Ketua Pelaksana program <em>Himpunan Goes To Company</em> (HGTC).</li>
+                    <li>Mencari dan mengelola mitra pendanaan potensial sebagai Koordinator Divisi Sponsorship untuk acara kepanitiaan PEKAN IT.</li>
+                    <li>Merancang strategi komunikasi dan relasi sebagai Koordinator Humas pada program kerja <em>Himtika Out Study</em> (HOS).</li>
+                    <li>Membimbing mahasiswa baru dalam beradaptasi dengan lingkungan akademik dan organisasi sebagai Kakak Pembimbing di IT Bootcamp dan Latihan Keterampilan Manajemen Mahasiswa - Pra Dasar (LKMM-PD).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- PROYEK TEKNIS -->
+        <div class="section">
+            <h3 class="section-title">Proyek Teknis</h3>
+            
+            <div style="margin-bottom: 8px;">
+                <div class="item-title">Web Development & Software System</div>
+                <ul>
+                    <li><strong>Website Transparansi Keuangan Desa:</strong> Membangun platform informasi berbasis web untuk memfasilitasi transparansi pencatatan dana dan pengelolaan keuangan di tingkat desa.</li>
+                    <li><strong>Aplikasi Kasir Warung (POS):</strong> Mengembangkan aplikasi kasir desktop menggunakan Java (NetBeans) untuk mempermudah manajemen transaksi dan pencatatan data penjualan harian.</li>
+                    <li><strong>Website Cafe DOTS:</strong> Mendesain dan mengembangkan website company profile serta katalog menu interaktif untuk sebuah kafe lokal.</li>
+                    <li><strong>Personal Portfolio:</strong> Mengembangkan website portofolio pribadi berbasis <em>Single Page Application</em> yang modern, interaktif, dan responsif menggunakan HTML, CSS, dan JavaScript.</li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="item-title">IoT, Jaringan & Server</div>
+                <ul>
+                    <li><strong>Lampu Otomatis IoT:</strong> Mengembangkan prototipe sistem perangkat keras pintar berupa lampu otomatis berbasis sensor suara yang terintegrasi dengan mikrokontroler Arduino Uno.</li>
+                    <li><strong>Sistem Voucher WiFi:</strong> Melakukan manajemen sistem voucher jaringan internet menggunakan MIKHMON dan merancang antarmuka portal <em>login</em> untuk pengguna.</li>
+                    <li><strong>Manajemen Server Virtual:</strong> Membangun, mengalokasikan, dan mengonfigurasi infrastruktur server virtual menggunakan <em>environment</em> Proxmox.</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
